@@ -199,10 +199,10 @@ function renderProducts() {
 
 // ── SUBFILTERS ───────────────────────────────────
 const sfMap = {
-  smartphones:[{v:'all',l:'All'},{v:'iphone',l:'iPhone'},{v:'samsung',l:'Samsung'},{v:'budget',l:'Budget Androids'}],
+  smartphones:[{v:'all',l:'All Models'},{v:'iphone',l:'🍎 iPhone'},{v:'samsung',l:'📱 Samsung'},{v:'budget',l:'💰 Budget Android'}],
   keypad:[{v:'all',l:'All'},{v:'nokia',l:'Nokia'},{v:'samsung',l:'Samsung'},{v:'itel',l:'Itel'}],
-  accessories:[{v:'all',l:'All'},{v:'covers',l:'Covers'},{v:'screenguard',l:'Screen Guard'},{v:'cables',l:'Cables'},{v:'chargers',l:'Chargers'}],
-  audio:[{v:'all',l:'All'},{v:'speakers',l:'Speakers'},{v:'neckbands',l:'Neckbands'},{v:'earbuds',l:'Earbuds'},{v:'earphones',l:'Earphones'}],
+  accessories:[{v:'all',l:'All'},{v:'covers',l:'🎒 Covers'},{v:'screenguard',l:'🛡️ Screen Guard'},{v:'cables',l:'🔌 Cables'},{v:'chargers',l:'⚡ Chargers'},{v:'powerbank',l:'🔋 Power Bank'},{v:'smartwatch',l:'⌚ Smartwatch'}],
+  audio:[{v:'all',l:'All'},{v:'speakers',l:'🔊 Speakers'},{v:'neckbands',l:'🎶 Neckbands'},{v:'earbuds',l:'🎧 Earbuds'},{v:'earphones',l:'🎵 Earphones'}],
 };
 
 function renderSubFilter() {
